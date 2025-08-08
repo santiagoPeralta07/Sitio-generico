@@ -1,0 +1,136 @@
+html, body{
+    margin: 0;
+}
+header{
+    background-color: #3C3D3D;
+    display: flex;
+    border-bottom:5px solid #282929;
+
+}
+.titulo_encabezado{
+    color: #fff;
+    font-family: 'Calibri';
+    margin: auto;
+    margin-left: 30px;
+    font-size: 20px;
+    text-decoration: none;
+}
+.usuario{
+    display: flex;
+
+}
+#imagenInicio:hover{
+    cursor: pointer;
+}
+.usuario_boton{
+    background-color: #76232F;
+    font-family: 'Calibri';
+    color: #fff;
+    font-size: 20px;
+    border: 2px solid #4e131b;
+    border-radius: 10px;
+    display: inline-flex;
+    margin: auto;
+    padding: 5px 10px;
+    margin-right: 20px;
+}
+.usuario_boton:hover{
+    background-color: #4e131b;
+}
+.menu{
+    background-color: #76232F;
+    display: flex;
+    justify-content: space-between;
+    padding: 0 10px;
+    position: relative;
+}
+.menu_boton{
+    background-color: transparent;
+    border: none;
+    color: #fff;
+    padding: 5px 10px;
+}
+.menu_boton:hover{
+    background-color: #4e131b;
+}
+.contenido{
+    width: 100%;
+    font-family: 'Calibri';
+    
+}
+h2{
+    text-align: center;
+    font-size: 30px;
+    margin: 10px 30px;
+    border-bottom:3px solid #282929;
+    color: #282929;
+}
+h3{
+    color: #282929;
+    font-size: 25px;
+    display: inline;
+    width: 240px;
+}
+section{
+    border-bottom:2px solid #282929;
+    margin:0 30px ;
+    font-size: 18px;
+    display: flex;
+    flex-direction: row;
+}
+.parrafo{
+    margin:20px 0;
+}
+.foto{
+    background-color: #9b9c9c;
+    margin: auto;
+    border-radius: 999px;
+    width: 250px;
+    height: 250px;
+    border:2px solid #3C3D3D;
+}
+dl{
+    width: 400px;
+}
+dd{
+    text-align: center;
+}
+.submenu{
+    position: absolute;
+    background-color:  #76232F;
+    color: #fff;
+    display: none;
+    flex-direction: column;
+    padding: 0 15px 0 5px;
+}
+.conetendor_menu{
+    position: relative;
+    margin: 0;
+    padding: 0;
+    border: none;
+}
+.submenu_boton{
+    color: #fff;
+    text-decoration: none;
+    font-family: 'Calibri';
+    padding:5px 0 5px 10px;
+    width: 100%;
+    
+}
+.submenu_boton:hover{
+    background-color: #4e131b;
+    border-left:8px solid #fff;
+    
+}
+.oculto{
+    display: flex;
+}
+#imagen_usuario{
+    margin-right: 5px;
+    width: 20px;
+    height: 20px;
+    margin-top: 2px;
+}
+button img{
+    height: 14px;
+}
